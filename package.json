@@ -1,6 +1,6 @@
 {
   "name": "@atlex/core",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "IoC container, routing, middleware, events, and HTTP foundation for Atlex",
   "type": "module",
   "license": "MIT",
