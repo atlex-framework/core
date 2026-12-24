@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+### Patch Changes
+
+- e9e81d9: Release in step with `@atlex/orm` so all Atlex packages share one version. No functional changes.
+
 ## 0.2.2
 
 ### Patch Changes
